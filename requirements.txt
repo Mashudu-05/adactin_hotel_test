@@ -1,0 +1,22 @@
+# BDD Framework
+behave==1.2.6
+
+# Selenium Web Automation
+selenium==4.18.1
+webdriver-manager==4.0.1
+
+# Allure Reporting
+allure-behave==2.13.2
+
+# Utilities (optional but recommended for scaling)
+python-dotenv==1.0.1
+requests==2.31.0
+
+# Logging & Helpers
+loguru==0.7.2
+
+# Data Handling (for future data-driven testing)
+pandas==2.2.1
+
+# Retry logic for flaky tests (optional)
+tenacity==8.2.3
